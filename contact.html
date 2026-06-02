@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>موسيقاتي | MOSIQATI — تواصل معنا</title>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body class="page-ready">
+<header id="mainHeader"><nav><a class="logo logo-link" href="index.html"><img alt="شعار موسيقاتي" class="brand-logo-img" src="assets/icons/logo.png"/><span>MOSIQATI</span></a><ul><li><a href="index.html"><img alt="الرئيسية" class="nav-icon" src="assets/icons/home.png"/><span data-ar="الرئيسية" data-en="Home">الرئيسية</span></a></li><li><a href="store.html"><img alt="المتجر" class="nav-icon" src="assets/icons/store.png"/><span data-ar="المتجر" data-en="Store">المتجر</span></a></li><li><a href="gifts.html"><img alt="الهدايا" class="nav-icon" src="assets/icons/gifts.png"/><span data-ar="الهدايا" data-en="Gifts">الهدايا</span></a></li><li><a href="offers.html"><img alt="العروض" class="nav-icon" src="assets/icons/offers.png"/><span data-ar="العروض" data-en="Offers">العروض</span></a></li><li><a href="about.html"><img alt="من نحن" class="nav-icon" src="assets/icons/about.png"/><span data-ar="من نحن" data-en="About us">من نحن</span></a></li><li><a href="cart.html"><img alt="سلة التسوق" class="nav-icon" src="assets/icons/cart.png"/><span data-ar="سلة التسوق" data-en="Cart">سلة التسوق</span><strong class="cart-count" id="cartCount">0</strong></a></li><li><a class="active nav-cta" href="contact.html"><img alt="تواصل معنا" class="nav-icon" src="assets/icons/contact.png"/><span data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</span></a></li></ul><div class="nav-controls"><button data-ar="الوضع الليلي" data-en="Dark mode" id="darkModeBtn" onclick="toggleDarkMode()" type="button">الوضع الليلي</button><button id="langBtn" onclick="toggleLang()" type="button">EN</button></div></nav></header>
+<div class="page-banner">
+<h1>📬 <span>تواصل معنا</span></h1>
+<p>نحن هنا للمساعدة — تواصل معنا بأي طريقة تناسبك</p>
+</div>
+<div class="section">
+<div class="contact-grid">
+<!-- Info Side -->
+<div class="contact-info">
+<h2>معلومات <span style="background:linear-gradient(135deg,var(--gold),var(--gold2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;">التواصل</span></h2>
+<div class="contact-item reveal">
+<div class="c-icon">📍</div>
+<div>
+<div class="c-label">العنوان</div>
+<div class="c-val">عمان، شارع الرينبو، قرب دوار الداخلية</div>
+</div>
+</div>
+<div class="contact-item reveal">
+<div class="c-icon">📞</div>
+<div>
+<div class="c-label">الهاتف</div>
+<div class="c-val">00962-6-1234567</div>
+</div>
+</div>
+<div class="contact-item reveal">
+<div class="c-icon">📱</div>
+<div>
+<div class="c-label">واتساب</div>
+<div class="c-val">00962-79-1234567</div>
+</div>
+</div>
+<div class="contact-item reveal">
+<div class="c-icon">✉️</div>
+<div>
+<div class="c-label">البريد الإلكتروني</div>
+<div class="c-val">info@mosiqati.jo</div>
+</div>
+</div>
+<div class="contact-item reveal">
+<div class="c-icon">🕒</div>
+<div>
+<div class="c-label">ساعات العمل</div>
+<div class="c-val">السبت – الخميس: 9ص – 9م</div>
+</div>
+</div>
+<h3 style="margin:28px 0 14px; font-size:16px; color:var(--text);">تابعنا على وسائل التواصل</h3>
+<div class="social-row reveal">
+<a class="soc-btn" href="https://www.facebook.com/" rel="noopener" target="_blank" title="فيسبوك">📘</a>
+<a class="soc-btn" href="https://www.instagram.com/" rel="noopener" target="_blank" title="إنستغرام">📸</a>
+<a class="soc-btn" href="https://www.youtube.com/" rel="noopener" target="_blank" title="يوتيوب">▶️</a>
+<a class="soc-btn" href="https://www.tiktok.com/" rel="noopener" target="_blank" title="تيك توك">🎵</a>
+<a class="soc-btn" href="https://wa.me/96261234567" rel="noopener" target="_blank" title="واتساب">💬</a>
+</div>
+<!-- Map placeholder -->
+<div class="map-ph reveal">
+<span>🗺️</span>
+<p style="color:var(--text-dim); font-weight:600;">خريطة الموقع</p>
+<p style="color:var(--text-dim); font-size:13px;">عمان، شارع الرينبو</p>
+</div>
+</div>
+<!-- Form Side -->
+<div class="contact-form-box reveal">
+<h2>أرسل لنا <span style="background:linear-gradient(135deg,var(--gold),var(--gold2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;">رسالة</span></h2>
+<form id="contactForm" onsubmit="submitForm(event)">
+<div class="form-group">
+<label>الاسم الكامل *</label>
+<input placeholder="أدخل اسمك الكامل" required="" type="text"/>
+</div>
+<div class="form-group">
+<label>البريد الإلكتروني *</label>
+<input placeholder="example@email.com" required="" type="email"/>
+</div>
+<div class="form-group">
+<label>رقم الهاتف</label>
+<input placeholder="07X-XXXXXXX" type="tel"/>
+</div>
+<div class="form-group">
+<label>الموضوع *</label>
+<select required="">
+<option value="">-- اختر الموضوع --</option>
+<option>استفسار عن منتج</option>
+<option>طلب خاص</option>
+<option>شكوى أو اقتراح</option>
+<option>طلب عرض سعر</option>
+<option>معلومات الضمان</option>
+<option>التسجيل في عضوية VIP</option>
+<option>أخرى</option>
+</select>
+</div>
+<div class="form-group">
+<label>الرسالة *</label>
+<textarea placeholder="اكتب رسالتك هنا..." required=""></textarea>
+</div>
+<button class="btn-submit-gold" type="submit">📤 إرسال الرسالة</button>
+</form>
+</div>
+</div>
+<!-- FAQ -->
+<h2 class="section-title" style="margin-top:80px;">الأسئلة <span>الشائعة</span></h2>
+<details class="reveal">
+<summary>هل تقدمون ضماناً على الآلات الموسيقية؟</summary>
+<p>نعم، جميع الآلات تأتي مع ضمان سنة كاملة ضد عيوب الصناعة. للاستفادة من الضمان احتفظ بالفاتورة الأصلية وتواصل معنا.</p>
+</details>
+<details class="reveal">
+<summary>هل يمكن إرجاع المنتجات أو استبدالها؟</summary>
+<p>يمكن إرجاع المنتجات خلال 7 أيام من تاريخ الشراء بشرط أن تكون في حالتها الأصلية وبدون استخدام مع الحفاظ على العبوة الأصلية.</p>
+</details>
+<details class="reveal">
+<summary>هل تتوفر خدمة التوصيل لجميع المحافظات؟</summary>
+<p>نعم، نوصّل لجميع محافظات الأردن. الشحن مجاني للطلبات التي تتجاوز 100 دينار، وبرسوم رمزية للطلبات الأقل من ذلك.</p>
+</details>
+<details class="reveal">
+<summary>كيف أنضم لعضوية VIP؟</summary>
+<p>فقط أرسل لنا رسالة عبر النموذج أعلاه أو تواصل عبر واتساب وسنفعّل عضويتك مجاناً خلال 24 ساعة. تشمل العضوية خصم 10% دائم وعروضاً حصرية.</p>
+</details>
+<details class="reveal">
+<summary>هل تقدمون دروساً في العزف؟</summary>
+<p>لا نقدم دروساً مباشرة، لكننا نتعاون مع أفضل المعلمين في عمان ويمكننا توصيتك بمن يناسب مستواك وآلتك الموسيقية.</p>
+</details>
+</div>
+<footer>
+<div class="footer-grid">
+<div>
+<div class="footer-logo"><img alt="شعار موسيقاتي" class="footer-logo-img" src="assets/icons/logo.png"/><span>MOSIQATI</span></div>
+<p>الرائد في بيع الآلات الموسيقية في الأردن منذ عام 2010.</p>
+</div>
+<div>
+<h3>روابط سريعة</h3>
+<a href="index.html">الرئيسية</a>
+<a href="store.html">المتجر</a>
+<a href="gifts.html">الهدايا</a>
+<a href="offers.html">العروض</a>
+<a href="about.html">نحن من</a>
+<a href="contact.html">تواصل معنا</a>
+<a href="cart.html">سلة التسوق</a></div>
+<div>
+<h3>تواصل معنا</h3>
+<p>📍 عمان، شارع الرينبو، الأردن</p>
+<p>📞 00962-6-1234567</p>
+<p>✉️ info@mosiqati.jo</p>
+</div>
+</div>
+<div class="footer-bottom">
+<p>© 2026 موسيقاتي MOSIQATI — جميع الحقوق محفوظة</p>
+</div>
+</footer>
+<div class="notification" id="notification"></div>
+<script src="script.js"></script>
+</body>
+</html>

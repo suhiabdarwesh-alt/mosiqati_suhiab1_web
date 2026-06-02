@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>موسيقاتي | MOSIQATI — الهدايا</title>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body class="page-ready">
+<header id="mainHeader"><nav><a class="logo logo-link" href="index.html"><img alt="شعار موسيقاتي" class="brand-logo-img" src="assets/icons/logo.png"/><span>MOSIQATI</span></a><ul><li><a href="index.html"><img alt="الرئيسية" class="nav-icon" src="assets/icons/home.png"/><span data-ar="الرئيسية" data-en="Home">الرئيسية</span></a></li><li><a href="store.html"><img alt="المتجر" class="nav-icon" src="assets/icons/store.png"/><span data-ar="المتجر" data-en="Store">المتجر</span></a></li><li><a class="active" href="gifts.html"><img alt="الهدايا" class="nav-icon" src="assets/icons/gifts.png"/><span data-ar="الهدايا" data-en="Gifts">الهدايا</span></a></li><li><a href="offers.html"><img alt="العروض" class="nav-icon" src="assets/icons/offers.png"/><span data-ar="العروض" data-en="Offers">العروض</span></a></li><li><a href="about.html"><img alt="من نحن" class="nav-icon" src="assets/icons/about.png"/><span data-ar="من نحن" data-en="About us">من نحن</span></a></li><li><a href="cart.html"><img alt="سلة التسوق" class="nav-icon" src="assets/icons/cart.png"/><span data-ar="سلة التسوق" data-en="Cart">سلة التسوق</span><strong class="cart-count" id="cartCount">0</strong></a></li><li><a class="nav-cta" href="contact.html"><img alt="تواصل معنا" class="nav-icon" src="assets/icons/contact.png"/><span data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</span></a></li></ul><div class="nav-controls"><button data-ar="الوضع الليلي" data-en="Dark mode" id="darkModeBtn" onclick="toggleDarkMode()" type="button">الوضع الليلي</button><button id="langBtn" onclick="toggleLang()" type="button">EN</button></div></nav></header>
+<div class="page-banner">
+<h1>🎁 الهدايا <span>الموسيقية</span></h1>
+<p>هدايا مميزة لكل محب للموسيقى — مثالية لكل المناسبات</p>
+</div>
+<div class="section">
+<!-- Guide chips -->
+<div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-bottom:50px;">
+<div style="background:rgba(245,166,35,0.1); border:1px solid rgba(245,166,35,0.3); color:var(--gold); padding:10px 22px; border-radius:25px; font-weight:600; font-size:14px;">👶 للأطفال</div>
+<div style="background:rgba(124,58,237,0.1); border:1px solid rgba(124,58,237,0.3); color:#a78bfa; padding:10px 22px; border-radius:25px; font-weight:600; font-size:14px;">🎓 للطلاب</div>
+<div style="background:rgba(34,197,94,0.1); border:1px solid rgba(34,197,94,0.3); color:#4ade80; padding:10px 22px; border-radius:25px; font-weight:600; font-size:14px;">🎸 للمحترفين</div>
+<div style="background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#f87171; padding:10px 22px; border-radius:25px; font-weight:600; font-size:14px;">💝 للمناسبات</div>
+</div>
+<h2 class="section-title">اختر <span>الهدية المثالية</span></h2>
+<div class="gifts-grid">
+<div class="gift-card reveal">
+<div class="gift-img">🎁</div>
+<div class="gift-body">
+<h3>باقة المبتدئ الشاملة</h3>
+<p>جيتار كلاسيكي + كتاب تعليمي + كابو + أوتار احتياطية + حقيبة</p>
+<div class="gift-price">185 دينار</div>
+<button class="btn-add" onclick="addToCart('باقة المبتدئ الشاملة')">أضف للسلة</button>
+</div>
+</div>
+<div class="gift-card reveal">
+<div class="gift-img">🎀</div>
+<div class="gift-body">
+<h3>بطاقة هدية موسيقاتي</h3>
+<p>دع المُهدى له يختار ما يريد بنفسه! صالحة لمدة سنة كاملة</p>
+<div class="gift-price">50 / 100 / 200 دينار</div>
+<button class="btn-add" onclick="addToCart('بطاقة هدية موسيقاتي')">اشتري الآن</button>
+</div>
+</div>
+<div class="gift-card reveal">
+<div class="gift-img">🎶</div>
+<div class="gift-body">
+<h3>طقم العناية بالآلة</h3>
+<p>زيت الأوتار، منظف الجسم، قطعة التلميع، حقيبة تخزين</p>
+<div class="gift-price">35 دينار</div>
+<button class="btn-add" onclick="addToCart('طقم العناية بالآلة')">أضف للسلة</button>
+</div>
+</div>
+<div class="gift-card reveal">
+<div class="gift-img">📚</div>
+<div class="gift-body">
+<h3>مكتبة النوتات الموسيقية</h3>
+<p>مجموعة 10 كتب لمختلف الآلات والمستويات</p>
+<div class="gift-price">45 دينار</div>
+<button class="btn-add" onclick="addToCart('مكتبة النوتات الموسيقية')">أضف للسلة</button>
+</div>
+</div>
+<div class="gift-card reveal">
+<div class="gift-img">🎸</div>
+<div class="gift-body">
+<h3>باقة الروك ستار ⭐</h3>
+<p>جيتار كهربائي + مضخم صغير + أوتار + كابل الربط</p>
+<div class="gift-price">380 دينار</div>
+<button class="btn-add" onclick="addToCart('باقة الروك ستار')">أضف للسلة</button>
+</div>
+</div>
+<div class="gift-card reveal">
+<div class="gift-img">🥁</div>
+<div class="gift-body">
+<h3>طقم الإيقاع للأطفال</h3>
+<p>دف + دربكة صغيرة + شيكر + مثلث — ممتع وتعليمي</p>
+<div class="gift-price">60 دينار</div>
+<button class="btn-add" onclick="addToCart('طقم الإيقاع للأطفال')">أضف للسلة</button>
+</div>
+</div>
+<div class="gift-card reveal">
+<div class="gift-img">🎹</div>
+<div class="gift-body">
+<h3>كيبورد الأطفال التعليمي</h3>
+<p>32 مفتاح ملون، نغمات حيوانات، أغانٍ تعليمية</p>
+<div class="gift-price">40 دينار</div>
+<button class="btn-add" onclick="addToCart('كيبورد الأطفال التعليمي')">أضف للسلة</button>
+</div>
+</div>
+<div class="gift-card reveal">
+<div class="gift-img">🎧</div>
+<div class="gift-body">
+<h3>سماعات الاستوديو</h3>
+<p>احترافية مغلقة، صوت خام واضح، للمنتجين والموسيقيين</p>
+<div class="gift-price">120 دينار</div>
+<button class="btn-add" onclick="addToCart('سماعات الاستوديو')">أضف للسلة</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Gift Guide Section -->
+<div style="background:var(--bg2); border-top:1px solid var(--border); border-bottom:1px solid var(--border); padding:70px 24px;">
+<div style="max-width:1280px; margin:0 auto;">
+<h2 class="section-title">كيف تختار <span>الهدية المناسبة؟</span></h2>
+<div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:22px;">
+<div onmouseout="this.style.borderColor='var(--border)'" onmouseover="this.style.borderColor='rgba(245,166,35,0.4)'" style="background:var(--card); border:1px solid var(--border); border-radius:18px; padding:28px; text-align:center; transition:all 0.3s;">
+<div style="font-size:50px; margin-bottom:14px;">👶</div>
+<h3 style="margin-bottom:10px; color:var(--gold);">للأطفال</h3>
+<p style="color:var(--text-dim); font-size:14px; line-height:1.7;">كيبورد ملون أو طقم إيقاع صغير يُشعل شغفهم بالموسيقى منذ الصغر</p>
+</div>
+<div onmouseout="this.style.borderColor='var(--border)'" onmouseover="this.style.borderColor='rgba(245,166,35,0.4)'" style="background:var(--card); border:1px solid var(--border); border-radius:18px; padding:28px; text-align:center; transition:all 0.3s;">
+<div style="font-size:50px; margin-bottom:14px;">🎓</div>
+<h3 style="margin-bottom:10px; color:var(--gold);">للطلاب</h3>
+<p style="color:var(--text-dim); font-size:14px; line-height:1.7;">باقة المبتدئ الشاملة تعطيه كل ما يحتاجه للبدء فوراً</p>
+</div>
+<div onmouseout="this.style.borderColor='var(--border)'" onmouseover="this.style.borderColor='rgba(245,166,35,0.4)'" style="background:var(--card); border:1px solid var(--border); border-radius:18px; padding:28px; text-align:center; transition:all 0.3s;">
+<div style="font-size:50px; margin-bottom:14px;">🎸</div>
+<h3 style="margin-bottom:10px; color:var(--gold);">للمحترفين</h3>
+<p style="color:var(--text-dim); font-size:14px; line-height:1.7;">سماعات الاستوديو أو طقم العناية — هدايا يقدّرها المحترف</p>
+</div>
+<div onmouseout="this.style.borderColor='var(--border)'" onmouseover="this.style.borderColor='rgba(245,166,35,0.4)'" style="background:var(--card); border:1px solid var(--border); border-radius:18px; padding:28px; text-align:center; transition:all 0.3s;">
+<div style="font-size:50px; margin-bottom:14px;">💡</div>
+<h3 style="margin-bottom:10px; color:var(--gold);">غير متأكد؟</h3>
+<p style="color:var(--text-dim); font-size:14px; line-height:1.7;">بطاقة الهدية الخيار الأذكى دائماً — يختار ما يحب بنفسه</p>
+</div>
+</div>
+</div>
+</div>
+<footer>
+<div class="footer-grid">
+<div>
+<div class="footer-logo"><img alt="شعار موسيقاتي" class="footer-logo-img" src="assets/icons/logo.png"/><span>MOSIQATI</span></div>
+<p>الرائد في بيع الآلات الموسيقية في الأردن منذ عام 2010.</p>
+</div>
+<div>
+<h3>روابط سريعة</h3>
+<a href="index.html">الرئيسية</a>
+<a href="store.html">المتجر</a>
+<a href="gifts.html">الهدايا</a>
+<a href="offers.html">العروض</a>
+<a href="about.html">نحن من</a>
+<a href="contact.html">تواصل معنا</a>
+<a href="cart.html">سلة التسوق</a></div>
+<div>
+<h3>تواصل معنا</h3>
+<p>📍 عمان، شارع الرينبو، الأردن</p>
+<p>📞 00962-6-1234567</p>
+<p>✉️ info@mosiqati.jo</p>
+</div>
+</div>
+<div class="footer-bottom">
+<p>© 2026 موسيقاتي MOSIQATI — جميع الحقوق محفوظة</p>
+</div>
+</footer>
+<div class="notification" id="notification"></div>
+<script src="script.js"></script>
+</body>
+</html>

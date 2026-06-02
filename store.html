@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>موسيقاتي | MOSIQATI — المتجر</title>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body class="page-ready">
+<header id="mainHeader"><nav><a class="logo logo-link" href="index.html"><img alt="شعار موسيقاتي" class="brand-logo-img" src="assets/icons/logo.png"/><span>MOSIQATI</span></a><ul><li><a href="index.html"><img alt="الرئيسية" class="nav-icon" src="assets/icons/home.png"/><span data-ar="الرئيسية" data-en="Home">الرئيسية</span></a></li><li><a class="active" href="store.html"><img alt="المتجر" class="nav-icon" src="assets/icons/store.png"/><span data-ar="المتجر" data-en="Store">المتجر</span></a></li><li><a href="gifts.html"><img alt="الهدايا" class="nav-icon" src="assets/icons/gifts.png"/><span data-ar="الهدايا" data-en="Gifts">الهدايا</span></a></li><li><a href="offers.html"><img alt="العروض" class="nav-icon" src="assets/icons/offers.png"/><span data-ar="العروض" data-en="Offers">العروض</span></a></li><li><a href="about.html"><img alt="من نحن" class="nav-icon" src="assets/icons/about.png"/><span data-ar="من نحن" data-en="About us">من نحن</span></a></li><li><a href="cart.html"><img alt="سلة التسوق" class="nav-icon" src="assets/icons/cart.png"/><span data-ar="سلة التسوق" data-en="Cart">سلة التسوق</span><strong class="cart-count" id="cartCount">0</strong></a></li><li><a class="nav-cta" href="contact.html"><img alt="تواصل معنا" class="nav-icon" src="assets/icons/contact.png"/><span data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</span></a></li></ul><div class="nav-controls"><button data-ar="الوضع الليلي" data-en="Dark mode" id="darkModeBtn" onclick="toggleDarkMode()" type="button">الوضع الليلي</button><button id="langBtn" onclick="toggleLang()" type="button">EN</button></div></nav></header>
+<div class="page-banner">
+<h1>🎸 <span>المتجر</span></h1>
+<p>تشكيلة واسعة من أفضل الآلات الموسيقية العالمية</p>
+</div>
+<div class="section">
+<!-- Filter Tabs -->
+<div class="filter-tabs">
+<button class="filter-tab active" onclick="filterProducts('all',this)">🎵 الكل</button>
+<button class="filter-tab" onclick="filterProducts('guitar',this)">🎸 جيتار</button>
+<button class="filter-tab" onclick="filterProducts('piano',this)">🎹 بيانو وكيبورد</button>
+<button class="filter-tab" onclick="filterProducts('drums',this)">🥁 إيقاع</button>
+<button class="filter-tab" onclick="filterProducts('strings',this)">🪗 وتريات</button>
+<button class="filter-tab" onclick="filterProducts('wind',this)">🎺 نفخيات</button>
+</div>
+<div class="products-grid" id="storeGrid"><div class="product-card reveal" data-cat="guitar">
+<span class="badge badge-hot">🔥 الأكثر مبيعاً</span>
+<img alt="جيتار كلاسيكي" class="product-img" src="assets/products/classic-guitar.png"/>
+<h3>جيتار كلاسيكي</h3>
+<p>خشب أرز طبيعي، 6 أوتار، للمبتدئين والمحترفين</p>
+<div class="price">150 دينار </div>
+<button class="btn-add" onclick="addToCart('جيتار كلاسيكي', 150, 'assets/products/classic-guitar.png', event)">أضف للسلة</button>
+</div>
+<div class="product-card reveal" data-cat="guitar">
+<span class="badge badge-sale">خصم 15%</span>
+<img alt="جيتار كهربائي Fender" class="product-img" src="assets/products/classic-guitar.png"/>
+<h3>جيتار كهربائي Fender</h3>
+<p>جسم صلب، 22 فريت، صوت احترافي لكل الأنواع</p>
+<div class="price">480 دينار <span class="price-old">565</span></div>
+<button class="btn-add" onclick="addToCart('جيتار كهربائي Fender', 480, 'assets/products/classic-guitar.png', event)">أضف للسلة</button>
+</div>
+<div class="product-card reveal" data-cat="piano">
+<span class="badge badge-sale">خصم 20%</span>
+<img alt="بيانو رقمي 88 مفتاح" class="product-img" src="assets/products/digital-piano.png"/>
+<h3>بيانو رقمي 88 مفتاح</h3>
+<p>حساسية لمس متكاملة، صوت احترافي، مثالي للبيت</p>
+<div class="price">640 دينار <span class="price-old">800</span></div>
+<button class="btn-add" onclick="addToCart('بيانو رقمي 88 مفتاح', 640, 'assets/products/digital-piano.png', event)">أضف للسلة</button>
+</div>
+<div class="product-card reveal" data-cat="piano">
+<span class="badge badge-new">جديد</span>
+<img alt="بيانو كهربائي" class="product-img" src="assets/products/electric-piano.png"/>
+<h3>بيانو كهربائي</h3>
+<p>صوت قوي ومفاتيح مريحة للتدريب والعزف</p>
+<div class="price">550 دينار </div>
+<button class="btn-add" onclick="addToCart('بيانو كهربائي', 550, 'assets/products/electric-piano.png', event)">أضف للسلة</button>
+</div>
+<div class="product-card reveal" data-cat="drums">
+<img alt="طقم طبول" class="product-img" src="assets/products/drums.png"/>
+<h3>طقم طبول</h3>
+<p>5 قطع كامل التجهيزات، مناسب للتدريب والعزف</p>
+<div class="price">350 دينار </div>
+<button class="btn-add" onclick="addToCart('طقم طبول', 350, 'assets/products/drums.png', event)">أضف للسلة</button>
+</div>
+<div class="product-card reveal" data-cat="strings">
+<span class="badge badge-hot">🏅 مميز</span>
+<img alt="عود عربي أصيل" class="product-img" src="assets/products/oud.png"/>
+<h3>عود عربي أصيل</h3>
+<p>خشب طبيعي، 11 وتر، صنع يدوي بالكامل</p>
+<div class="price">200 دينار </div>
+<button class="btn-add" onclick="addToCart('عود عربي أصيل', 200, 'assets/products/oud.png', event)">أضف للسلة</button>
+</div>
+<div class="product-card reveal" data-cat="strings">
+<span class="badge badge-sale">خصم 10%</span>
+<img alt="كمان احترافي" class="product-img" src="assets/products/violin.png"/>
+<h3>كمان احترافي</h3>
+<p>مع الحقيبة والقوس، صوت واضح ومناسب للمستويات المتقدمة</p>
+<div class="price">160 دينار <span class="price-old">178</span></div>
+<button class="btn-add" onclick="addToCart('كمان احترافي', 160, 'assets/products/violin.png', event)">أضف للسلة</button>
+</div>
+<div class="product-card reveal" data-cat="wind">
+<span class="badge badge-new">جديد</span>
+<img alt="ساكسفون" class="product-img" src="assets/products/saxophone.png"/>
+<h3>ساكسفون</h3>
+<p>نحاس ذهبي، مناسب للجاز والموسيقى الكلاسيكية</p>
+<div class="price">450 دينار </div>
+<button class="btn-add" onclick="addToCart('ساكسفون', 450, 'assets/products/saxophone.png', event)">أضف للسلة</button>
+</div>
+<div class="product-card reveal" data-cat="strings">
+<span class="badge badge-new">جديد</span>
+<img alt="أكورديون" class="product-img" src="assets/products/accordion.png"/>
+<h3>أكورديون</h3>
+<p>آلة مميزة بصوت غني ومناسبة للعروض الموسيقية</p>
+<div class="price">300 دينار </div>
+<button class="btn-add" onclick="addToCart('أكورديون', 300, 'assets/products/accordion.png', event)">أضف للسلة</button>
+</div></div>
+</div>
+<footer>
+<div class="footer-grid">
+<div>
+<div class="footer-logo"><img alt="شعار موسيقاتي" class="footer-logo-img" src="assets/icons/logo.png"/><span>MOSIQATI</span></div>
+<p>الرائد في بيع الآلات الموسيقية في الأردن منذ عام 2010.</p>
+</div>
+<div>
+<h3>روابط سريعة</h3>
+<a href="index.html">الرئيسية</a>
+<a href="store.html">المتجر</a>
+<a href="gifts.html">الهدايا</a>
+<a href="offers.html">العروض</a>
+<a href="about.html">نحن من</a>
+<a href="contact.html">تواصل معنا</a>
+<a href="cart.html">سلة التسوق</a></div>
+<div>
+<h3>تواصل معنا</h3>
+<p>📍 عمان، شارع الرينبو، الأردن</p>
+<p>📞 00962-6-1234567</p>
+<p>✉️ info@mosiqati.jo</p>
+</div>
+</div>
+<div class="footer-bottom">
+<p>© 2026 موسيقاتي MOSIQATI — جميع الحقوق محفوظة</p>
+</div>
+</footer>
+<div class="notification" id="notification"></div>
+<script src="script.js"></script>
+</body>
+</html>
